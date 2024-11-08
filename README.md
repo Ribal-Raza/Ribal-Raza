@@ -1,7 +1,7 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Ribal Raza
 ==================================================================================================================================
 
-Front End Developer
+Web Developer
 -------------------
 
 As my educational background is in Computer Engineering. After my graduation, I started learning Web development and started working as a junior front-end developer. I aspire to become a full-stack developer.
