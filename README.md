@@ -8,7 +8,6 @@ As my educational background is in Computer Engineering. After my graduation, I 
 * 🌍  I'm based in Pakistan
 * ✉️  You can contact me at [ribalraza1@gmail.com](mailto:ribalraza1@gmail.com)
 * 🧠  I'm learning System Design and Architecture.
-* 🤝  I'm open to collaborating on Front-end side of projects based on React.js
 
 
 ### Skills
